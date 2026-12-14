@@ -361,6 +361,14 @@ p {
   font-size: 1rem;
 }
 
+.steps small {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
 .steps svg {
   width: 48px;
   height: 48px;
@@ -432,13 +440,14 @@ button:focus-visible {
   }
 
   .steps {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 32px;
   }
 
   .steps li {
     grid-template-columns: 32px 48px 1fr;
-    align-items: start;
+    align-items: center;
+    align-content: start;
   }
 
   .steps li span {

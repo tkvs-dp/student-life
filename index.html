@@ -6,7 +6,7 @@
   <title>STUDENT LIFE｜學生生活管家</title>
   <meta name="description" content="STUDENT LIFE：學生生活管家，讓每天的生活更有條理。課表、作業、記帳、讀書計時，一支 App 搞定。">
   <meta name="theme-color" content="#f7f6f1">
-  <!-- 這頁只有淺色版：告訴瀏覽器別在手機深色模式下自動把它調暗 -->
+  <!-- 這頁只有淺色版：請瀏覽器不要自動把它轉成深色（小米手機的深色模式仍會把整個 Chrome 調暗，網頁擋不了） -->
   <meta name="color-scheme" content="only light">
   <meta property="og:title" content="STUDENT LIFE｜學生生活管家">
   <meta property="og:description" content="課表、作業、記帳、讀書計時，一支 App 搞定。">
@@ -61,14 +61,19 @@
 
     <section class="install" aria-labelledby="install-title">
       <h2 id="install-title">安裝</h2>
+      <!-- 步驟和提示裡的按鈕名稱，是在小米 9（Android 11）上實際安裝時畫面出現的字 -->
       <ol class="steps">
         <li>
           <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 6v24m0 0-9-9m9 9 9-9M10 40h28"/></svg>
-          <span>下載 APK 檔</span>
+          <span>下載 APK<small>跳出「檔案可能有害」時，按「仍要下載」</small></span>
         </li>
         <li>
           <svg aria-hidden="true" viewBox="0 0 48 48"><rect x="12" y="20" width="24" height="20" rx="4"/><path d="M17 20v-5a7 7 0 0 1 13.6-2.3"/><circle cx="24" cy="30" r="2.5"/></svg>
-          <span>允許安裝不明來源 App</span>
+          <span>允許 Chrome 安裝 App<small>按「設定」，打開「允許這個來源的應用程式」</small></span>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 5 9 11v11c0 10 6.5 17.5 15 21 8.5-3.5 15-11 15-21V11z"/><path d="M24 17v10m0 6v.5"/></svg>
+          <span>按「安裝」<small>被 Play 安全防護擋下時，按「更多詳情」再按「仍要安裝」</small></span>
         </li>
         <li>
           <svg aria-hidden="true" viewBox="0 0 48 48"><rect x="13" y="5" width="22" height="38" rx="5"/><path d="M19 24l4 4 7-8"/></svg>
