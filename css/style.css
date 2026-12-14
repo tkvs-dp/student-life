@@ -12,6 +12,7 @@
 }
 
 :root {
+  color-scheme: only light;
   --paper: #f7f6f1;
   --grid: #dfe6ec;
   --margin: #e5a29a;
